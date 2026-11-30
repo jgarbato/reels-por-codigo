@@ -1,0 +1,24 @@
+# gerado em cada reel pelo build e pela renderização
+assets/
+audio/
+compositions/
+vo-tx/
+.hyperframes/
+.catalogo/
+renders/
+index.html
+hyperframes.json
+REVISAO.md
+*.mp4
+*.wav
+
+# kit de efeitos sonoros (não distribuído)
+_engine/kit/
+_engine/kit.json
+
+# python e sistema
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
